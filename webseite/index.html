@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unstoppable Mom Fit – Coaching</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top">Unstoppable <span class="mom">Mom</span> Fit</a>
+
+      <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#welcome">Willkommen</a>
+        <a href="#offer">Angebot</a>
+        <a href="#results">Erfolge</a>
+        <a href="#contact">Kontakt</a>
+        <button class="btn btn--small" id="bookBtnTop" type="button">Termin buchen</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>Stark werden – trotz Alltag.</h1>
+        <p>
+          Krafttraining & Empowerment für Frauen (z.B. Mamas) – mit Plan, Struktur und Motivation.
+        </p>
+
+        <div class="hero__cta">
+          <button class="btn" id="bookBtnHero" type="button">Termin buchen</button>
+          <a class="btn btn--ghost" href="#offer">Angebot ansehen</a>
+        </div>
+
+        <div class="hero__badges">
+          <span class="badge">Krafttraining</span>
+          <span class="badge">Female Empowerment</span>
+          <span class="badge">Online Coaching</span>
+        </div>
+      </div>
+
+      <div class="hero__imageWrap">
+        <!-- FOTO HIER: assets/bianca.jpg -->
+        <img class="hero__image" src="assets/bianca.jpg" alt="Coach Foto" />
+        <div class="hero__imageGlow" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Welcome -->
+  <section id="welcome" class="section">
+    <div class="container split">
+      <div>
+        <h2>Herzlich willkommen</h2>
+        <p class="muted">
+          Du willst dich wieder stark fühlen, Muskeln aufbauen und einen Plan, der zu deinem Leben passt?
+          Dann bist du hier richtig. Wir arbeiten strukturiert, realistisch und nachhaltig.
+        </p>
+
+        <ul class="list">
+          <li>Individueller Trainingsplan</li>
+          <li>Unterstützung & Accountability</li>
+          <li>Fokus: Stärke, Energie, Selbstbewusstsein</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Dein nächster Schritt</h3>
+        <p class="muted">
+          Buche ein kurzes Kennenlern-Gespräch. Danach weißt du genau, welcher Plan zu dir passt.
+        </p>
+        <button class="btn" id="bookBtnWelcome" type="button">Jetzt Termin sichern</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer -->
+  <section id="offer" class="section section--bordeaux">
+    <div class="container">
+      <h2>Mein Angebot</h2>
+      <p class="muted">Klar strukturiert – damit du schnell weißt, was du bekommst.</p>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Online Coaching</h3>
+          <p>Trainingsplan, Updates, Feedback und regelmäßiger Check-in.</p>
+        </div>
+        <div class="card">
+          <h3>1:1 Training</h3>
+          <p>Fokus auf Technik, Progression und Ergebnisse – effizient & sicher.</p>
+        </div>
+        <div class="card">
+          <h3>Ernährung (optional)</h3>
+          <p>Praktisch, alltagstauglich, ohne Crash-Diets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results / Testimonials -->
+  <section id="results" class="section section--orange"></section>
+    <div class="container">
+      <h2>Erfolge</h2>
+      <p class="muted">Hier kannst du später echte Kunden-Testimonials einsetzen.</p>
+
+      <div class="grid3">
+        <div class="card">
+          <p class="quote">“Ich hatte endlich wieder Energie – und einen Plan, den ich durchziehen konnte.”</p>
+          <p class="muted">– Kundin A</p>
+        </div>
+        <div class="card">
+          <p class="quote">“Keine Ausreden mehr. Struktur + Motivation haben alles verändert.”</p>
+          <p class="muted">– Kundin B</p>
+        </div>
+        <div class="card">
+          <p class="quote">“Ich fühle mich stark. Nicht perfekt – aber konsequent.”</p>
+          <p class="muted">– Kundin C</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section section--alt">
+    <div class="container contactgrid">
+      <div class="card">
+        <h2>Kontakt</h2>
+        <p class="muted">
+          Schreib mir kurz, worum es geht – oder buche direkt einen Termin.
+        </p>
+
+        <form id="contactForm" class="form" novalidate>
+          <label>
+            Name
+            <input id="name" type="text" placeholder="Dein Name" required />
+            <small class="error" id="nameError"></small>
+          </label>
+
+          <label>
+            E-Mail
+            <input id="email" type="email" placeholder="dein@mail.de" required />
+            <small class="error" id="emailError"></small>
+          </label>
+
+          <label>
+            Nachricht
+            <textarea id="message" rows="5" placeholder="Wobei soll ich dir helfen?" required></textarea>
+            <small class="error" id="messageError"></small>
+          </label>
+
+          <button class="btn" type="submit">Absenden</button>
+          <p class="form__success" id="formSuccess" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Termin buchen</h3>
+        <p class="muted">
+          Klick hier und wähle einen freien Slot. 
+        </p>
+        <button class="btn" id="bookBtnContact" type="button">Termin öffnen</button>
+
+        <div class="divider"></div>
+
+        <p class="muted small">
+          
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> UnstoppableMomFit</p>
+      <a href="#top" class="muted">Nach oben ↑</a>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal__overlay" id="modalOverlay"></div>
+
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Termin buchen">
+      <div class="modal__top">
+        <strong>Termin buchen</strong>
+        <button class="modal__close" id="modalClose" aria-label="Schließen">✕</button>
+      </div>
+
+      <!-- Hier wird der Buchungsanbieter eingebettet -->
+      <iframe
+        id="bookingFrame"
+        title="Terminbuchung"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+
+      <p class="muted small">
+        Wenn das Overlay nicht lädt, kannst du alternativ einen externen Link nutzen.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
